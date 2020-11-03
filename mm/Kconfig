@@ -907,6 +907,9 @@ config MEMFD_ASHMEM_SHIM
 
 	  Unless you are running Android, say N.
 
+config KMAP_LOCAL
+	bool
+
 source "mm/damon/Kconfig"
 
 endmenu
