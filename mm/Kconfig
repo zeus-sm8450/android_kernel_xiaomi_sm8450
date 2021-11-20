@@ -910,6 +910,9 @@ config MEMFD_ASHMEM_SHIM
 config KMAP_LOCAL
 	bool
 
+config KMAP_LOCAL_NON_LINEAR_PTE_ARRAY
+	bool
+
 source "mm/damon/Kconfig"
 
 endmenu
